@@ -16,7 +16,7 @@
 
 ### Варианты использования
 
-![Варианты использования](Laboratory10/Diagrams/UseCase.png)
+![Варианты использования](Laboratory10/Diagrams/UseCase1.png)
 
 ### Классы
 
